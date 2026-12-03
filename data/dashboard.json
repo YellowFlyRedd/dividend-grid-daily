@@ -3,21 +3,21 @@
     "name": "东阿阿胶",
     "thscode": "000423.SZ"
   },
-  "as_of": "2026-12-02T13:43:52+08:00",
+  "as_of": "2026-12-03T18:09:49+08:00",
   "source": "同花顺金融数据服务",
   "price_adjustment": "none（不复权，与实时快照口径一致）",
   "snapshot": {
     "thscode": "000423.SZ",
     "ticker": "000423",
-    "volume": 5008519,
-    "turnover": 254963560,
-    "last_price": 51.31,
-    "price_change": 0.54,
-    "price_change_ratio_pct": 1.06362,
-    "open_price": 50.57,
-    "high_price": 51.62,
-    "low_price": 50.3,
-    "prev_price": 50.77
+    "volume": 4730643,
+    "turnover": 242976530,
+    "last_price": 51.45,
+    "price_change": 0.37,
+    "price_change_ratio_pct": 0.724354,
+    "open_price": 51.28,
+    "high_price": 51.85,
+    "low_price": 50.78,
+    "prev_price": 51.08
   },
   "dividend": {
     "basis_year": 2025,
@@ -188,45 +188,45 @@
     "low": 45.09,
     "mid": 49.19,
     "high": 54.11,
-    "current_yield_pct": 5.27
+    "current_yield_pct": 5.26
   },
   "technicals": {
     "boll": {
       "daily": {
         "available": true,
-        "current": 51.31,
-        "lower": 49.01,
-        "middle": 51.2,
-        "upper": 53.39,
-        "position": 0.5243,
+        "current": 51.45,
+        "lower": 49.07,
+        "middle": 51.24,
+        "upper": 53.41,
+        "position": 0.5488,
         "zone": "middle",
         "label": "中轨附近"
       },
       "weekly": {
         "available": true,
-        "current": 51.31,
+        "current": 51.45,
         "lower": 43.72,
         "middle": 49.23,
-        "upper": 54.73,
-        "position": 0.6892,
+        "upper": 54.75,
+        "position": 0.7009,
         "zone": "middle",
         "label": "中部偏上"
       },
       "monthly": {
         "available": true,
-        "current": 51.31,
+        "current": 51.45,
         "lower": 44.06,
         "middle": 50.63,
-        "upper": 57.19,
-        "position": 0.552,
+        "upper": 57.2,
+        "position": 0.5621,
         "zone": "middle",
         "label": "中轨附近"
       }
     },
     "monthly_macd": {
-      "dif": -0.8723,
-      "dea": -0.6717,
-      "histogram": -0.2006,
+      "dif": -0.8845,
+      "dea": -0.7037,
+      "histogram": -0.1808,
       "below_zero_axis": true
     },
     "sma30_monthly": 52.82
