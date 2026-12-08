@@ -3,21 +3,21 @@
     "name": "东阿阿胶",
     "thscode": "000423.SZ"
   },
-  "as_of": "2026-12-08T05:48:32+08:00",
+  "as_of": "2026-12-09T04:19:04+08:00",
   "source": "同花顺金融数据服务",
   "price_adjustment": "none（不复权，与实时快照口径一致）",
   "snapshot": {
     "thscode": "000423.SZ",
     "ticker": "000423",
-    "volume": 7681708,
-    "turnover": 406465790,
-    "last_price": 53.23,
-    "price_change": 0.95,
-    "price_change_ratio_pct": 1.817138,
-    "open_price": 52.04,
-    "high_price": 53.34,
-    "low_price": 51.78,
-    "prev_price": 52.28
+    "volume": 9946231,
+    "turnover": 533934500,
+    "last_price": 53.95,
+    "price_change": 0.72,
+    "price_change_ratio_pct": 1.352621,
+    "open_price": 53.01,
+    "high_price": 54.2,
+    "low_price": 52.92,
+    "prev_price": 53.23
   },
   "dividend": {
     "basis_year": 2025,
@@ -188,48 +188,48 @@
     "low": 45.09,
     "mid": 49.19,
     "high": 54.11,
-    "current_yield_pct": 5.08
+    "current_yield_pct": 5.01
   },
   "technicals": {
     "boll": {
       "daily": {
         "available": true,
-        "current": 53.23,
-        "lower": 49.21,
-        "middle": 51.59,
-        "upper": 53.98,
-        "position": 0.843,
+        "current": 53.95,
+        "lower": 49.63,
+        "middle": 51.9,
+        "upper": 54.17,
+        "position": 0.9518,
         "zone": "near-upper",
         "label": "靠近上轨"
       },
       "weekly": {
         "available": true,
-        "current": 53.23,
-        "lower": 43.58,
-        "middle": 49.39,
-        "upper": 55.21,
-        "position": 0.8298,
+        "current": 53.95,
+        "lower": 43.51,
+        "middle": 49.43,
+        "upper": 55.35,
+        "position": 0.8818,
         "zone": "near-upper",
         "label": "靠近上轨"
       },
       "monthly": {
         "available": true,
-        "current": 53.23,
-        "lower": 44.06,
-        "middle": 50.72,
-        "upper": 57.38,
-        "position": 0.6883,
+        "current": 53.95,
+        "lower": 44.04,
+        "middle": 50.76,
+        "upper": 57.48,
+        "position": 0.7374,
         "zone": "middle",
         "label": "中部偏上"
       }
     },
     "monthly_macd": {
-      "dif": -0.7425,
-      "dea": -0.6753,
-      "histogram": -0.0672,
+      "dif": -0.6851,
+      "dea": -0.6638,
+      "histogram": -0.0212,
       "below_zero_axis": true
     },
-    "sma30_monthly": 52.88
+    "sma30_monthly": 52.9
   },
   "signals": {
     "moon_dip": {
