@@ -3,20 +3,20 @@
     "name": "东阿阿胶",
     "thscode": "000423.SZ"
   },
-  "as_of": "2026-12-16T11:41:49+08:00",
+  "as_of": "2026-12-17T02:55:02+08:00",
   "source": "同花顺金融数据服务",
   "price_adjustment": "none（不复权，与实时快照口径一致）",
   "snapshot": {
     "thscode": "000423.SZ",
     "ticker": "000423",
-    "volume": 4472610,
-    "turnover": 242194570,
-    "last_price": 54.12,
-    "price_change": -0.83,
-    "price_change_ratio_pct": -1.510464,
+    "volume": 6944715,
+    "turnover": 375441370,
+    "last_price": 53.62,
+    "price_change": -1.33,
+    "price_change_ratio_pct": -2.420382,
     "open_price": 54.92,
     "high_price": 55.23,
-    "low_price": 53.72,
+    "low_price": 53.54,
     "prev_price": 54.95
   },
   "dividend": {
@@ -188,48 +188,48 @@
     "low": 45.09,
     "mid": 49.19,
     "high": 54.11,
-    "current_yield_pct": 5.0
+    "current_yield_pct": 5.05
   },
   "technicals": {
     "boll": {
       "daily": {
         "available": true,
-        "current": 54.12,
-        "lower": 50.01,
+        "current": 53.62,
+        "lower": 50.03,
         "middle": 52.59,
-        "upper": 55.17,
-        "position": 0.7957,
+        "upper": 55.15,
+        "position": 0.7016,
         "zone": "middle",
         "label": "中部偏上"
       },
       "weekly": {
         "available": true,
-        "current": 54.12,
-        "lower": 43.59,
-        "middle": 49.39,
-        "upper": 55.2,
-        "position": 0.907,
+        "current": 53.62,
+        "lower": 43.64,
+        "middle": 49.37,
+        "upper": 55.1,
+        "position": 0.8711,
         "zone": "near-upper",
         "label": "靠近上轨"
       },
       "monthly": {
         "available": true,
-        "current": 54.12,
-        "lower": 44.03,
-        "middle": 50.77,
-        "upper": 57.5,
-        "position": 0.7488,
+        "current": 53.62,
+        "lower": 44.05,
+        "middle": 50.74,
+        "upper": 57.43,
+        "position": 0.7151,
         "zone": "middle",
         "label": "中部偏上"
       }
     },
     "monthly_macd": {
-      "dif": -0.6482,
-      "dea": -0.6269,
-      "histogram": -0.0213,
+      "dif": -0.7114,
+      "dea": -0.6691,
+      "histogram": -0.0423,
       "below_zero_axis": true
     },
-    "sma30_monthly": 52.91
+    "sma30_monthly": 52.89
   },
   "signals": {
     "moon_dip": {
